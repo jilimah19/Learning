@@ -1,0 +1,105 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+} 
+
+section {
+    height: 100%;
+    width: 100%;
+    background: #F5D04E;
+    padding: 150px;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.card {
+    height: 400px;
+    width: 300px;
+    border: 0.1px solid #535050;
+    border-radius: 2px;
+    background: #FFFFFF;
+    padding: 20px;
+    justify-content: center;
+    align-items: center;
+    border-radius: 12px;
+    margin-bottom: 10px;
+    box-shadow: 8px 8px 0 0 #000;
+    font-family: sans-serif;
+}
+
+.card-image img {
+    height: 120px;
+    width: 260px;
+}
+
+.learn {
+    background: #F5D04E;
+    padding: 2px 5px 2px 6.5px;
+    padding-right: 10px;
+    width: 70px;
+    text-align: center;
+    border-radius: 4px;
+    margin: 12px 0;
+    font-size: 14px;
+}
+
+time {
+    font-size: 12px;
+    margin-bottom: 20px;
+    color: #494848;
+}
+
+.card h2 {
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.text-1 {
+    margin: 0 0 20px 0 ;
+    color: #494848;
+    font-size: 14px;
+}
+.author-section{
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+    gap: 12px;
+}
+
+.author-section img {
+    height: 50px;
+    width: 50px;
+}
+
+.profile {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    overflow: hidden;
+
+}
+
+.learn:hover {
+    color: #FFFFFF;
+    background-color: #000;
+}
+
+.author-section h4:hover {
+    color: #FFFFFF;
+    background: #000;
+}
+time:hover {
+    color: rgb(158, 4, 4);
+}
+
+.card:hover {
+    box-shadow: 4px 4px 0px 0px #831313;
+    transform: translate(-4px, -4px);
+}
